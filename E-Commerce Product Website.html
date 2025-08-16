@@ -1,0 +1,202 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flipkart Furniture Store</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f1f3f6;
+    }
+
+    /* Navbar Styles */
+    .navbar {
+      background-color: #2874f0;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      color: white;
+    }
+
+    .search-container {
+      display: flex;
+      align-items: center;
+      flex: 1;
+      max-width: 500px;
+    }
+
+    .search-container input {
+      width: 100%;
+      padding: 8px;
+      border: none;
+      border-radius: 2px 0 0 2px;
+      font-size: 14px;
+    }
+
+    .search-container button {
+      background-color: #ffe500;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 0 2px 2px 0;
+      cursor: pointer;
+    }
+
+    .nav-buttons {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .nav-buttons button {
+      background: none;
+      border: none;
+      color: white;
+      font-size: 14px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .nav-buttons button:hover {
+      text-decoration: underline;
+    }
+
+    /* Category Grid Styles */
+    h1 {
+      text-align: center;
+      margin: 30px 0 20px;
+      color: #333;
+    }
+
+    .category-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 20px;
+      max-width: 1200px;
+      margin: auto;
+      padding: 0 20px 40px;
+    }
+
+    .category-card {
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      text-align: center;
+      padding: 16px;
+      transition: transform 0.2s ease;
+    }
+
+    .category-card:hover {
+      transform: translateY(-5px);
+    }
+
+    .category-card img {
+      width: 100px;
+      height: 100px;
+      object-fit: contain;
+      margin-bottom: 10px;
+    }
+
+    .category-title {
+      font-size: 1rem;
+      color: #444;
+    }
+
+    @media (max-width: 600px) {
+      .navbar {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .search-container {
+        margin-bottom: 10px;
+      }
+
+      .nav-buttons {
+        justify-content: space-around;
+        flex-wrap: wrap;
+      }
+
+      h1 {
+        font-size: 1.2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="search-container">
+      <input type="text" placeholder="Search for products, brands and more">
+      <button><i class="fas fa-search"></i></button>
+    </div>
+    <div class="nav-buttons">
+      <button>Login</button>
+      <button>Become a Seller</button>
+      <button>More <i class="fas fa-caret-down"></i></button>
+      <button><i class="fas fa-shopping-cart"></i> Cart</button>
+    </div>
+  </nav>
+
+  <!-- Furniture Category Grid -->
+  <h1>ALL IN ALL SHOP</h1>
+  <div class="category-grid">
+    <div class="category-card"><img src="https://mysleepyhead.com/media/catalog/product/4/t/4thaug_2ndhalf5889_green.jpg"><div class="category-title">Sofas</div></div>
+
+    <div class="category-card"><img src="https://images.woodenstreet.de/image/cache/data/wardrobes-mdf/zyra-4-door-wardrobe-without-mirror-gothic-grey-classic-oak-finish/new-logo/1-810x702.jpg"><div class="category-title">Wardrobes</div></div>
+
+    <div class="category-card"><img src="https://images.squarespace-cdn.com/content/v1/615cf0ec02ba0a4962cf2b7f/7e3058a6-a19f-4d6f-a6cd-ca86f551730e/DSC08098.JPG"><div class="category-title">WATCH</div></div>
+
+    <div class="category-card"><img src="https://www.creatorhandicrafts.com/cdn/shop/files/Screenshot-544.png?v=1734463466"><div class="category-title">Center Tables</div></div>
+
+    <div class="category-card"><img src="https://m.media-amazon.com/images/I/81KoHJWAOxL._UF894,1000_QL80_.jpg"><div class="category-title">Beds</div></div>
+
+    <div class="category-card"><img src="https://m.media-amazon.com/images/I/61w7GU8FCPL._UF894,1000_QL80_.jpg"><div class="category-title">shoes stand</div></div>
+
+    <div class="category-card"><img src="https://surhi.in/cdn/shop/collections/Mens_Wear.webp?v=1721029303"><div class="category-title">Mens wear</div></div>
+
+    <div class="category-card"><img src="https://m.media-amazon.com/images/I/81Bx6ssxBfL._UY1100_.jpg"><div class="category-title">womens wear</div></div>
+
+<div class="category-card"><img src="https://liandli.in/cdn/shop/files/LICD120_1_-min_800x.jpg?v=1696415763"><div class="category-title">chilld wear</div></div>
+
+<div class="category-card"><img src="https://images.meesho.com/images/products/432947737/sx3yy_512.webp?width=512"><div class="category-title">new born baby collections</div></div>
+
+
+
+<div class="category-card"><img src="https://m.media-amazon.com/images/I/81c8P8xJqQL.jpg"><div class="category-title">photp frams</div></div>
+
+<div class="category-card"><img src="https://images-cdn.ubuy.co.in/6354ce1f4da71819737dbd83-yinasi-3d-acrylic-wall-stickers-modern.jpg
+"><div class="category-title">wall stickers</div></div>
+
+<div class="category-card"><img src="https://www.parragonpublishing.in/cdn/shop/files/Jack-and-the-beanstalk-3d-front.jpg?v=1754655123"><div class="category-title">story books</div></div>
+
+<div class="category-card"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQ6YOGXheo7QsyQvybAfQ1NP8BUNY4oSt82w&s"><div class="category-title">tv</div></div>
+
+
+     
+    <div class="category-card"><img src="https://m.media-amazon.com/images/I/71DozMyPCBL.jpg"><div class="category-title">laptops</div></div>
+
+    <div class="category-card"><img src="https://soniofficemate.com/wp-content/uploads/2024/10/Executive-Kit-230.webp"><div class="category-title">Stationary item</div></div>
+
+    <div class="category-card"><img src="https://c.ndtvimg.com/2021-09/uofkgou8_kitchen-appliances650_625x300_17_September_21.jpg"><div class="category-title">kitchen accessories</div></div>
+
+    <div class="category-card"><img src="https://c8.alamy.com/comp/2BEYGN2/stack-pile-collage-of-various-musical-instruments-electric-guitar-violin-piano-keyboard-bongo-drums-tamburin-harmonica-trumpet-brass-percussion-stud-2BEYGN2.jpg"><div class="category-title">music thinks</div></div>
+
+    <div class="category-card"><img src="https://storio.in/cdn/shop/files/61tCyalILiL.jpg?v=1712376510"><div class="category-title">kids play thinks</div></div>
+
+    <div class="category-card"><img src="https://images.naptol.com/usr/local/csp/staticContent/product_images/horizontal/750x750/Set-of-6-Printed-travel-bag-1.jpg"><div class="category-title">Bags</div></div>
+
+    <div class="category-card"><img src="https://images.woodenstreet.de/image/cache/data/shilpi-clocks/brown-boho-solid-wood-analog-wall-clock/updated/1-810x702.jpg"><div class="category-title">wall clocks</div></div>
+  </div>
+
+
+</body>
+</html>
